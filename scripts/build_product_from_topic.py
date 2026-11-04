@@ -22,6 +22,8 @@ from src.product_generator.outline_builder import (
 from src.product_generator.content_expander import ContentExpander
 from src.product_generator.pdf_exporter import markdown_to_pdf
 
+import utils.transport
+import utils.session
 def sanitize_filename(name: str) -> str:
     """Convert title to safe filename."""
     return name.lower().replace(' ', '-').replace(':', '').replace('/', '-')
